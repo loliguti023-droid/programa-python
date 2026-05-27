@@ -1,3 +1,8 @@
+# -----------------------------------------
+# Nombre del estudiante: Natalia Gallardo Ponare
+# Grupo: 213022_965
+# Programa: Ingieneria de sistemas
+# Código Fuente: Autoria propia
 # Matriz de videoteca
 
 videoteca = [
